@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Translate Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f5f5f7;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        h1 { font-size: 28px; margin-bottom: 10px; color: #1a1a1a; }
+        h2 { font-size: 20px; margin: 30px 0 15px; color: #C25E00; border-bottom: 2px solid #fbe8d2; padding-bottom: 8px; }
+        p { margin: 12px 0; }
+        .date { color: #666; font-size: 14px; margin-bottom: 30px; }
+        ul { margin: 15px 0; padding-left: 25px; }
+        li { margin: 8px 0; }
+        .highlight { background: #fbe8d2; padding: 15px 20px; border-radius: 8px; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #f0f0f0; }
+        .lang-switch { position: fixed; top: 20px; right: 20px; background: #C25E00; color: white; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-size: 14px; z-index: 100; }
+        .lang-switch:hover { background: #D96C00; }
+        footer { margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 13px; text-align: center; }
+    </style>
+</head>
+<body>
+    <a href="orangetranslate-privacy.html" class="lang-switch">中文</a>
+
+    <div class="container">
+        <h1>Orange Translate Privacy Policy</h1>
+        <p class="date">Last Updated: October 28, 2026</p>
+
+        <div class="highlight">
+            <strong>Core Commitment:</strong> Orange Translate (橙子翻译) is designed privacy-first. Your microphone audio is processed only to transcribe and translate it. Your transcripts, translations, and audio recordings are stored only on your device and are never uploaded to any server by us.
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>Orange Translate ("the App") is a real-time speech translation app: it listens to speech or ambient audio with your device microphone, transcribes it, translates it into up to 3 target languages simultaneously, and can read translations aloud. You can save a session as history (text plus per-segment audio). This policy explains how information is handled.</p>
+
+        <h2>2. Information Collection</h2>
+        <p><strong>We do not collect any personal data. The App contains no analytics, no advertising, no trackers, and no third-party SDKs.</strong></p>
+        <ul>
+            <li>No account or login required</li>
+            <li>No transcripts, translations, or recordings uploaded by us</li>
+            <li>No location data, cookies, or device fingerprinting</li>
+            <li>No data sold or shared with third parties</li>
+        </ul>
+
+        <h2>3. How Your Audio Is Processed</h2>
+        <p>When you start a listening session, microphone audio is processed in the following pipeline:</p>
+        <table>
+            <tr>
+                <th>Stage</th>
+                <th>Where it happens</th>
+                <th>What leaves your device</th>
+            </tr>
+            <tr>
+                <td>Speech recognition (transcription)</td>
+                <td>On device whenever your device supports on-device recognition for the selected language (the App requires on-device mode whenever available). On older system versions or languages without on-device support, audio is processed by Apple's speech recognition service under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</td>
+                <td>Potentially to Apple only (never to us); on modern systems, nothing</td>
+            </tr>
+            <tr>
+                <td>Translation</td>
+                <td>Entirely on device using Apple's Translation framework. Language packs are downloaded from Apple on first use of a language.</td>
+                <td>Nothing</td>
+            </tr>
+            <tr>
+                <td>Text-to-speech read-aloud</td>
+                <td>Entirely on device (AVSpeechSynthesizer)</td>
+                <td>Nothing</td>
+            </tr>
+            <tr>
+                <td>Session recording (optional, per segment)</td>
+                <td>Audio slices are saved as local files in the App sandbox on your device</td>
+                <td>Nothing</td>
+            </tr>
+        </table>
+
+        <h2>4. Data Stored on Your Device</h2>
+        <table>
+            <tr>
+                <th>Data</th>
+                <th>Purpose</th>
+                <th>Storage</th>
+            </tr>
+            <tr>
+                <td>Session transcripts and translations</td>
+                <td>Display and saved history</td>
+                <td>Local device only</td>
+            </tr>
+            <tr>
+                <td>Per-segment audio recordings (.m4a)</td>
+                <td>Replay original audio of saved sessions</td>
+                <td>Local device only; deleted together with the session</td>
+            </tr>
+            <tr>
+                <td>Language pair and App preferences</td>
+                <td>Remember your settings</td>
+                <td>Local device only (system settings storage)</td>
+            </tr>
+            <tr>
+                <td>Purchase status</td>
+                <td>Unlock Pro features</td>
+                <td>Local device, synced via your Apple ID by Apple</td>
+            </tr>
+        </table>
+
+        <h2>5. System Permissions</h2>
+        <table>
+            <tr>
+                <th>Permission</th>
+                <th>Purpose</th>
+                <th>Required?</th>
+            </tr>
+            <tr>
+                <td>Microphone</td>
+                <td>Capture speech for real-time transcription and translation</td>
+                <td>Required for the core feature — the App cannot translate speech without it</td>
+            </tr>
+            <tr>
+                <td>Speech Recognition</td>
+                <td>Convert captured audio into text using Apple's Speech framework</td>
+                <td>Required for the core feature</td>
+            </tr>
+        </table>
+        <p>Audio is captured only while a listening session is active. Stopping the session or sending the App to the background immediately stops capture.</p>
+
+        <h2>6. In-App Purchases</h2>
+        <p>The App offers auto-renewing subscriptions (monthly / yearly, with a free trial where eligible) and a one-time lifetime purchase that unlock Pro features (multi-target translation and saving session history). Billing is handled entirely by Apple through your Apple ID:</p>
+        <ul>
+            <li>We do not collect, store, or transmit any payment information</li>
+            <li>Apple provides us only with the transaction result</li>
+            <li>You can restore purchases at any time from the App's paywall</li>
+        </ul>
+
+        <h2>7. Data Retention and Deletion</h2>
+        <ul>
+            <li>Delete a single saved session: in the History page — this permanently removes its text and audio recordings</li>
+            <li>Delete everything: uninstall the App — iOS removes all local data</li>
+        </ul>
+        <p>Because none of your content ever reaches our servers, we cannot retrieve or delete it remotely — this is by design.</p>
+
+        <h2>8. Children's Privacy</h2>
+        <p>The App is not directed at children under 13 and does not knowingly collect any information from anyone.</p>
+
+        <h2>9. Your Rights (GDPR / UK GDPR / CCPA)</h2>
+        <p>Because the App collects no personal data, there is no personal data to access, export, or delete on our side. You retain full control of all content on your device, and may delete it at any time as described in Section 7. If you believe Apple's speech recognition service (used only when on-device recognition is unavailable) processed your audio, requests regarding that processing should be directed to Apple.</p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this policy from time to time. Changes will be posted on this page with an updated "Last Updated" date. Continued use of the App after changes indicates your acceptance.</p>
+
+        <h2>11. Contact Us</h2>
+        <p>If you have questions about this policy or your data, contact us:</p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:bingdoumi@163.com">bingdoumi@163.com</a></li>
+        </ul>
+        <p>For EU consumers, please include "EU Privacy Inquiry" in the subject line for priority handling.</p>
+
+        <footer>
+            <p>&copy; 2026 Orange Translate (橙子翻译). All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
