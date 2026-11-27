@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picendar 技术支持</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f5f5f7;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        h1 { font-size: 28px; margin-bottom: 10px; color: #1a1a1a; }
+        h2 { font-size: 20px; margin: 30px 0 15px; color: #2E7D32; display: flex; align-items: center; gap: 8px; }
+        p { margin: 12px 0; }
+        .tagline { color: #666; font-size: 16px; margin-bottom: 30px; }
+        ul { margin: 15px 0; padding-left: 25px; }
+        li { margin: 8px 0; }
+        .section { background: white; padding: 25px; border-radius: 12px; margin: 20px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .contact-item { display: flex; align-items: flex-start; gap: 12px; margin: 15px 0; }
+        .contact-item svg { flex-shrink: 0; width: 24px; height: 24px; fill: #2E7D32; margin-top: 3px; }
+        .faq-item { background: #fafafa; padding: 15px 20px; border-radius: 8px; margin: 12px 0; border-left: 3px solid #2E7D32; }
+        .faq-item strong { color: #1a1a1a; }
+        .faq-item p { margin: 8px 0 0 0; color: #555; }
+        .lang-switch { position: fixed; top: 20px; right: 20px; background: #2E7D32; color: white; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-size: 14px; z-index: 100; }
+        .lang-switch:hover { background: #43A047; }
+        footer { margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 13px; text-align: center; }
+        a { color: #2E7D32; }
+    </style>
+</head>
+<body>
+    <a href="picendar-support-en.html" class="lang-switch">English</a>
+
+    <div class="container">
+        <h1>Picendar</h1>
+        <p class="tagline">把你的相册变成日历热力图 · 一眼看清你的拍照生活</p>
+
+        <div class="section">
+            <h2>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="#2E7D32"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                联系我们
+            </h2>
+            <div class="contact-item">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <div>
+                    <strong>邮箱</strong><br>
+                    <a href="mailto:bingdoumi@163.com">bingdoumi@163.com</a>
+                </div>
+            </div>
+            <div class="contact-item">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <div>
+                    <strong>小红书</strong><br>
+                    <span>ID：819661319</span>
+                </div>
+            </div>
+            <p style="color: #888; font-size: 14px; margin-top: 15px;">
+                我们会在 1–3 个工作日内回复你的咨询。
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="#2E7D32"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+                常见问题
+            </h2>
+            <div class="faq-item">
+                <strong>问：Picendar 会把我的照片上传到云端吗？</strong>
+                <p>答：不会。Picendar 完全在本机运行 — 热力图统计、分类、浏览全部在你的设备上完成。无账号、无云同步、没有任何照片离开你的手机。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：为什么需要相册权限？</strong>
+                <p>答：Picendar 通过 iOS 系统的 Photos 框架读取照片的拍摄日期等元数据来构建日历热力图。删除照片只会发生在你主动操作并经系统确认的场景，照片画质永远不会被改动。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：热力图的颜色深浅代表什么？</strong>
+                <p>答：颜色越深代表当天拍摄的照片越多。色阶根据你该年的数据自动分档（Fisher-Jenks 算法），所以每个热力图都为你自己的拍摄习惯量身定做。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：怎么快速清理相册？</strong>
+                <p>答：使用 Slide 快筛 — 像翻卡片一样浏览照片：上滑把不要的照片丢进垃圾桶，左右滑动跳过，最后在垃圾桶里统一确认删除或恢复。此外也可以在照片浏览页长按进入多选批量操作。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：免费版和付费版的区别是什么？</strong>
+                <p>答：免费版可以查看完整的年度/月度热力图，每日有有限的次数进入日/月详情浏览。终身买断一次性解锁无限次浏览与全部功能，之后不再有任何订阅或额外付费。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：重装或换设备后如何恢复购买？</strong>
+                <p>答：打开 App，进入付费墙点击"恢复购买"，用购买时的 Apple ID 登录即可自动重新解锁终身版。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：可以申请退款吗？</strong>
+                <p>答：可以。App 内购买的退款由 Apple 处理，请访问 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。欧盟/英国消费者享有 14 天撤销权 — 详见<a href="picendar-terms.html">使用条款第六条</a>。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：「那年今日」是什么？</strong>
+                <p>答：主界面魔法抽屉里的小功能 — 每天随机展示一张往年同一天拍摄的照片，帮你找回被遗忘的回忆，也可以一键进入那天完整浏览。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：支持哪些设备和语言？</strong>
+                <p>答：支持运行 iOS 16 或更高版本的 iPhone 和 iPad。界面提供英语、简体中文、日语、德语、法语、西班牙语、韩语共 7 种语言。</p>
+            </div>
+            <div class="faq-item">
+                <strong>问：卸载 App 后我的数据会怎样？</strong>
+                <p>答：App 只会在设备本地保存扫描缓存、标记与偏好，卸载即全部清除。你的照片始终在系统相册中，不受任何影响。</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="#2E7D32"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                隐私保护
+            </h2>
+            <p>Picendar 致力于保护你的隐私：</p>
+            <ul style="margin-left: 20px; color: #555;">
+                <li>不收集任何个人数据</li>
+                <li>不含第三方分析或广告</li>
+                <li>无需账号或登录</li>
+                <li>所有统计均在本机完成，照片不上传、不复制、不改动</li>
+            </ul>
+            <p style="margin-top: 15px;">
+                详见完整的 <a href="picendar-privacy.html">隐私政策</a> 和 <a href="picendar-terms.html">使用条款 (EULA)</a>。
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="#2E7D32"><path d="M19 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.11 0 2-.9 2-2V5c0-1.1-.89-2-2-2zm-9 14l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                问题反馈
+            </h2>
+            <p>反馈 bug 或问题时，请尽量包含以下信息：</p>
+            <ul style="margin-left: 20px; color: #555;">
+                <li>Picendar 版本号（在"菜单"页面查看，如"1.0"）</li>
+                <li>iOS / iPadOS 系统版本</li>
+                <li>设备型号（iPhone/iPad）</li>
+                <li>相册规模（大约多少张照片）</li>
+                <li>复现问题的具体步骤</li>
+                <li>如可能，附截图或录屏</li>
+            </ul>
+            <p style="margin-top: 15px;">
+                邮件至 <a href="mailto:bingdoumi@163.com">bingdoumi@163.com</a>，标题注明"Picendar Bug 反馈"。
+            </p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Picendar. 保留所有权利。</p>
+        </footer>
+    </div>
+</body>
+</html>

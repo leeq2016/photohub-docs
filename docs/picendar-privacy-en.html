@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picendar Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f5f5f7;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        h1 { font-size: 28px; margin-bottom: 10px; color: #1a1a1a; }
+        h2 { font-size: 20px; margin: 30px 0 15px; color: #2E7D32; border-bottom: 2px solid #e2f0e3; padding-bottom: 8px; }
+        p { margin: 12px 0; }
+        .date { color: #666; font-size: 14px; margin-bottom: 30px; }
+        ul { margin: 15px 0; padding-left: 25px; }
+        li { margin: 8px 0; }
+        .highlight { background: #e2f0e3; padding: 15px 20px; border-radius: 8px; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #f0f0f0; }
+        .lang-switch { position: fixed; top: 20px; right: 20px; background: #2E7D32; color: white; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-size: 14px; z-index: 100; }
+        .lang-switch:hover { background: #43A047; }
+        footer { margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; color: #888; font-size: 13px; text-align: center; }
+    </style>
+</head>
+<body>
+    <a href="picendar-privacy.html" class="lang-switch">中文</a>
+
+    <div class="container">
+        <h1>Picendar Privacy Policy</h1>
+        <p class="date">Last Updated: November 27, 2026</p>
+
+        <div class="highlight">
+            <strong>Core Commitment:</strong> Picendar is a fully on-device app. Your photos and videos are never uploaded, copied, or modified. All statistics are computed locally on your device.
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>Picendar ("the App") is a photo calendar app that turns your photo library into a yearly heatmap, so you can see your photo life at a glance, browse any day, and organize your library. This policy explains how we handle your information.</p>
+
+        <h2>2. Information Collection</h2>
+        <p><strong>This app does not collect any personal data.</strong></p>
+        <ul>
+            <li>No photos or videos uploaded or transmitted</li>
+            <li>No account or login required</li>
+            <li>No cookies or tracking technologies</li>
+            <li>No data shared with third parties</li>
+            <li>No advertising or analytics SDKs</li>
+        </ul>
+
+        <h2>3. Data Access and Storage</h2>
+        <p>The App reads photo library metadata (via the iOS Photos framework) to build its calendar heatmap. The photos themselves always stay in the system photo library — the App only views them:</p>
+        <table>
+            <tr>
+                <th>Data Type</th>
+                <th>Purpose</th>
+                <th>Storage</th>
+            </tr>
+            <tr>
+                <td>Photo metadata (creation date, media type, favorite flag, media subtypes (screenshots / Live Photos), video duration, file size)</td>
+                <td>Compute the daily/weekly heatmap levels and yearly statistics</td>
+                <td>Read on device; aggregated counts cached locally</td>
+            </tr>
+            <tr>
+                <td>Scan cache (per-day counts, stored as JSON)</td>
+                <td>Instant cold start for very large libraries</td>
+                <td>App sandbox caches directory, auto-removable</td>
+            </tr>
+            <tr>
+                <td>Photo location coordinates (from photo EXIF)</td>
+                <td>Display location names in the "Location" grouping</td>
+                <td>Resolved to place names via Apple's geoding service; results cached locally</td>
+            </tr>
+            <tr>
+                <td>Day markers and usage preferences</td>
+                <td>Remember your highlighted days and settings</td>
+                <td>Local device only (UserDefaults)</td>
+            </tr>
+        </table>
+        <p><strong>All computation happens locally on your device. Your photos are never copied out of the photo library, and their quality is never altered.</strong></p>
+
+        <h2>4. System Permissions</h2>
+        <table>
+            <tr>
+                <th>Permission</th>
+                <th>Purpose</th>
+                <th>Required?</th>
+            </tr>
+            <tr>
+                <td>Photo Library (full access)</td>
+                <td>Read metadata to build the heatmap; browse photos; perform the delete/favorite/album operations you explicitly request</td>
+                <td>Required — the App cannot function without it. Deleting or modifying photos only ever happens through actions you initiate and confirm.</td>
+            </tr>
+        </table>
+        <p>If you deny access, the App shows a permission explanation screen with a link to Settings, and no data is accessed.</p>
+
+        <h2>5. Third-Party Services</h2>
+        <p>The App uses no third-party SDKs of any kind. The only external services involved are Apple's own, built into iOS:</p>
+        <ul>
+            <li><strong>Apple StoreKit</strong> — processes in-app purchases (see Section 6)</li>
+            <li><strong>Apple CLGeocoder</strong> — converts photo EXIF coordinates into place names for the location grouping; queries contain coordinates only, no photos</li>
+        </ul>
+
+        <h2>6. In-App Purchases</h2>
+        <p>Picendar offers an optional one-time lifetime purchase (a non-consumable in-app purchase) that unlocks unlimited detail views and all premium features; the free version includes a limited number of views per day. Purchase processing and billing are handled entirely by Apple through your Apple ID.</p>
+        <ul>
+            <li>We do not collect, store, or transmit any payment information</li>
+            <li>Apple provides us only with the transaction result (purchased or not)</li>
+            <li>Purchase status syncs through your Apple ID and can be restored via the "Restore" button in the paywall</li>
+            <li>For refunds, contact Apple via reportaproblem.apple.com</li>
+        </ul>
+
+        <h2>7. Data Retention and Deletion</h2>
+        <p>All App data lives only on your device:</p>
+        <ul>
+            <li>Clear scan caches: pull-to-refresh triggers a re-scan, and iOS removes caches automatically under storage pressure</li>
+            <li>Delete all App data: uninstall the App — iOS removes all caches, markers, and preferences</li>
+            <li>Your photos are never touched by deletion of App data — they remain in your system photo library</li>
+        </ul>
+        <p>Because we have none of your data on any server, we cannot retrieve, restore, or delete it remotely — this is by design, for your privacy.</p>
+
+        <h2>8. Children's Privacy</h2>
+        <p>This App is not directed at children under 13 and does not knowingly collect any information from children. Since no data is collected at all, no special children's privacy protections are triggered.</p>
+
+        <h2>9. Your Rights (EU / GDPR / UK GDPR / CCPA)</h2>
+        <p>Because Picendar does not collect or process any personal data, the data-rights provisions of GDPR (EU), UK GDPR, and CCPA do not produce any data for you to exercise. You retain full control of all data on your device, and photos remain governed by your choice of photo library settings.</p>
+
+        <h2>10. International Transfers</h2>
+        <p>No photo data leaves your device. The only network communications are with Apple's own services (StoreKit purchase verification and CLGeocoder place-name lookups), governed by Apple's privacy policy.</p>
+
+        <h2>11. Security</h2>
+        <p>Your photo library access is mediated by the iOS Photos framework and app sandbox isolation. The App cannot export photos silently, access other apps' data, or be accessed by them. Deleting photos always requires your explicit action and the system confirmation dialog.</p>
+
+        <h2>12. Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Continued use of the App after changes indicates your acceptance.</p>
+
+        <h2>13. Contact Us</h2>
+        <p>If you have questions about this privacy policy or your data, please contact us:</p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:bingdoumi@163.com">bingdoumi@163.com</a></li>
+            <li><strong>Xiaohongshu (小红书) ID:</strong> 819661319</li>
+        </ul>
+        <p>For EU consumers, you may also contact us via email with the subject line "EU Privacy Inquiry" for priority handling.</p>
+
+        <footer>
+            <p>&copy; 2026 Picendar. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
